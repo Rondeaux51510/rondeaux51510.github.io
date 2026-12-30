@@ -1,0 +1,8 @@
+GAMING ZONE — site gratuit
+
+1) Ouvrez index.html pour prévisualiser le site sur votre ordinateur.
+2) Pour le publier gratuitement, utilisez GitHub Pages : créez un dépôt public nommé exactement VOTRENOM.github.io, ajoutez index.html, puis activez Settings > Pages si nécessaire.
+3) L'adresse publique sera https://VOTRENOM.github.io/
+
+Remplacez VOTRENOM par votre nom d'utilisateur GitHub. Ne partagez jamais votre mot de passe.
+Le site est une première version statique : les espaces communauté, tournois et actualités sont des sections de présentation, pas encore des fonctions avec comptes ou base de données.
